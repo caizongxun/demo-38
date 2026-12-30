@@ -1,0 +1,78 @@
+/* Velvet & Bitter — 3-Layer Design Token Architecture */
+:root,
+[data-theme="mahogany-noir"] {
+  --bg: #14100E;
+  --surface: #1D1714;
+  --surface-elevated: #271F1B;
+  --fg: #F4ECE1;
+  --fg-muted: #BFB2A3;
+  --border: #382C25;
+  --border-strong: #57453A;
+  --accent: #D89C4E;
+  --accent-hover: #E7B168;
+  --accent-fg: #14100E;
+  --accent-soft: #2E2217;
+  --success: #7FC89B;
+  --success-bg: #192B21;
+  --danger: #F08A8A;
+  --danger-bg: #351C1C;
+  --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 16px 38px rgba(0, 0, 0, 0.48);
+}
+
+[data-theme="champagne-parlor"] {
+  --bg: #F7F2E8;
+  --surface: #EDE4D5;
+  --surface-elevated: #FFFFFF;
+  --fg: #1F1714;
+  --fg-muted: #5A4C44;
+  --border: #D9CCB8;
+  --border-strong: #B8A58C;
+  --accent: #8B2E36;
+  --accent-hover: #6F2229;
+  --accent-fg: #FFFFFF;
+  --accent-soft: #F3E2E4;
+  --success: #26593E;
+  --success-bg: #E5F1EA;
+  --danger: #9B2C2C;
+  --danger-bg: #FBEAEA;
+  --shadow-sm: 0 2px 10px rgba(31, 23, 20, 0.06);
+  --shadow-md: 0 12px 30px rgba(31, 23, 20, 0.09);
+}
+
+[data-theme="absinthe-salon"] {
+  --bg: #0F1815;
+  --surface: #16231F;
+  --surface-elevated: #1E2E29;
+  --fg: #EEF2EC;
+  --fg-muted: #B0BEB5;
+  --border: #2B3F38;
+  --border-strong: #466359;
+  --accent: #C6B05B;
+  --accent-hover: #D8C472;
+  --accent-fg: #0F1815;
+  --accent-soft: #252E1E;
+  --success: #82CFA1;
+  --success-bg: #172B21;
+  --danger: #F08A8A;
+  --danger-bg: #341D1D;
+  --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.34);
+  --shadow-md: 0 16px 38px rgba(0, 0, 0, 0.5);
+}
+
+:root {
+  --font-display: "Libre Baskerville", Georgia, "Times New Roman", serif;
+  --font-body: "Urbanist", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "Azeret Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 170ms;
+  --dur-med: 300ms;
+  --max-w: 1180px;
+}

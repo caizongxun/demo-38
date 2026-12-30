@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="mahogany-noir">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reserve Table — Velvet & Bitter</title>
+  <meta name="description" content="Velvet &amp; Bitter — Vinyl Listening Bar &amp; Botanical Cocktail Lounge 3-Page HTML Template.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@400;600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>(function(){try{var t=localStorage.getItem('vb_theme_v1');if(t==='mahogany-noir'||t==='champagne-parlor'||t==='absinthe-salon'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="index.html">
+        <span class="brand-crest" aria-hidden="true">V</span>
+        <span>
+          <span class="brand-title">Velvet &amp; Bitter</span>
+          <span class="brand-sub">West Loop Listening Bar</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+          <a class="nav-link" href="index.html">The Lounge</a>
+          <a class="nav-link" href="menu.html">Cocktails & Flight</a>
+          <a class="nav-link" href="reserve.html" aria-current="page">Reserve Table</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="theme-switcher" role="group" aria-label="Salon Color Theme">
+          <button type="button" class="theme-btn" data-theme-choice="mahogany-noir" aria-pressed="true">Noir</button>
+          <button type="button" class="theme-btn" data-theme-choice="champagne-parlor" aria-pressed="false">Parlor</button>
+          <button type="button" class="theme-btn" data-theme-choice="absinthe-salon" aria-pressed="false">Botanical</button>
+        </div>
+        <button type="button" id="menu-open-btn" class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" hidden role="dialog" aria-modal="true" aria-label="Lounge Navigation">
+    <div class="drawer-top">
+      <span class="brand-title">Velvet &amp; Bitter</span>
+      <button type="button" id="menu-close-btn" class="menu-toggle" aria-label="Close navigation menu">Close</button>
+    </div>
+    <nav class="drawer-nav" aria-label="Mobile Navigation">
+          <a class="nav-link" href="index.html">The Lounge</a>
+          <a class="nav-link" href="menu.html">Cocktails & Flight</a>
+          <a class="nav-link" href="reserve.html" aria-current="page">Reserve Table</a>
+    </nav>
+    <div>
+      <p class="eyebrow">Salon Atmosphere</p>
+      <div class="drawer-themes" role="group" aria-label="Mobile Color Theme">
+        <button type="button" class="theme-btn" data-theme-choice="mahogany-noir" aria-pressed="true">Noir</button>
+        <button type="button" class="theme-btn" data-theme-choice="champagne-parlor" aria-pressed="false">Parlor</button>
+        <button type="button" class="theme-btn" data-theme-choice="absinthe-salon" aria-pressed="false">Botanical</button>
+      </div>
+    </div>
+  </div>
+  <main id="main-content">
+    <section class="hero-section">
+      <div class="container">
+        <p class="eyebrow">TABLE &amp; BOOTH RESERVATIONS</p>
+        <h1 class="display-h1">Reserve your evening booth or marble rail seat.</h1>
+        <p class="lead">
+          Select your preferred acoustic zone and arrival window. Any tasting flight configured on the Cocktails page
+          carries over automatically below so your bartender can chill glassware ahead of arrival.
+        </p>
+
+        <div id="carried-flight-banner" class="carried-banner" hidden style="margin-top:24px;">
+          <div>
+            <span class="pour-meta" style="color:var(--accent);">ATTACHED TASTING FLIGHT</span>
+            <p id="carried-flight-text" style="margin:4px 0 0;font-size:0.93rem;font-weight:500;"></p>
+          </div>
+          <div class="btn-row" style="margin-top:0;">
+            <a class="btn btn-secondary" href="menu.html#flight-builder">Edit Flight</a>
+            <button type="button" id="clear-flight-btn" class="btn btn-ghost">Clear</button>
+          </div>
+        </div>
+
+        <div class="reserve-grid" style="margin-top:26px;">
+          <form id="lounge-reserve-form" class="panel-card" novalidate>
+            <h2 class="card-h3" style="margin-bottom:14px;">1. Select Salon Seating Zone</h2>
+            <div class="zone-grid" role="group" aria-label="Seating Zone">
+              <button type="button" class="zone-btn" data-zone-choice="Marble Bar Rail (1-2 Guests)" aria-pressed="false">
+                <strong style="display:block;font-size:0.9rem;">Marble Bar Rail</strong>
+                <span class="pour-meta">1&ndash;2 Guests · Front Row</span>
+              </button>
+              <button type="button" class="zone-btn" data-zone-choice="Velvet Listening Booth (2-6 Guests)" aria-pressed="true">
+                <strong style="display:block;font-size:0.9rem;">Velvet Listening Booth</strong>
+                <span class="pour-meta">2&ndash;6 Guests · Sweet Spot</span>
+              </button>
+              <button type="button" class="zone-btn" data-zone-choice="Private Apothecary Alcove (6-8 Guests)" aria-pressed="false">
+                <strong style="display:block;font-size:0.9rem;">Apothecary Alcove</strong>
+                <span class="pour-meta">6&ndash;8 Guests · Semi-Private</span>
+              </button>
+            </div>
+
+            <h2 class="card-h3" style="margin:18px 0 14px;">2. Guest Details &amp; Evening Window</h2>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="res-name">Guest Name</label>
+                <input id="res-name" type="text" autocomplete="name" placeholder="Devon Mercer" required>
+              </div>
+              <div class="field">
+                <label for="res-email">Email Address</label>
+                <input id="res-email" type="email" autocomplete="email" placeholder="guest@example.com" required>
+              </div>
+              <div class="field">
+                <label for="res-date">Evening Date</label>
+                <input id="res-date" type="date" required>
+              </div>
+              <div class="field">
+                <label for="res-slot">Arrival Window</label>
+                <select id="res-slot">
+                  <option value="18:00 Aperitivo Set">18:00 &mdash; Aperitivo Set</option>
+                  <option value="20:30 Prime Vinyl Set">20:30 &mdash; Prime Vinyl Set</option>
+                  <option value="22:30 Late-Night Listening">22:30 &mdash; Late-Night Listening</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-grid-2" style="margin-top:16px;">
+              <div class="field">
+                <label for="res-party">Party Size</label>
+                <select id="res-party">
+                  <option value="1">1 Guest</option>
+                  <option value="2" selected>2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="8">8 Guests</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="res-occasion">Occasion (Optional)</label>
+                <select id="res-occasion">
+                  <option value="Evening Listening">Evening Listening</option>
+                  <option value="Date Night">Date Night</option>
+                  <option value="Anniversary / Celebration">Anniversary / Celebration</option>
+                  <option value="Client Hospitality">Client Hospitality</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field" style="margin-top:16px;">
+              <label for="res-notes">Tasting Notes &amp; Dietary Preferences</label>
+              <textarea id="res-notes" placeholder="Share preferred spirit profiles, zero-proof requests, or allergies..."></textarea>
+            </div>
+
+            <div class="btn-row">
+              <button type="submit" class="btn btn-primary">Confirm Table Reservation</button>
+            </div>
+            <div id="reserve-status" class="form-status" hidden role="status" aria-live="polite"></div>
+          </form>
+
+          <aside class="vinyl-card">
+            <div>
+              <p class="eyebrow" style="margin-bottom:4px;">HOUSE ETIQUETTE</p>
+              <h3 class="card-h3">Listening Room Guidelines</h3>
+              <ul class="vinyl-list">
+                <li>
+                  <span class="vinyl-time">SOUND</span>
+                  <div>
+                    <span class="vinyl-title">Conversational Volume</span>
+                    <span class="vinyl-sub">Speak warmly at table level so the analog records remain clear.</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="vinyl-time">LIGHT</span>
+                  <div>
+                    <span class="vinyl-title">No Flash Photography</span>
+                    <span class="vinyl-sub">Dimmed screens preserve candlelight intimacy for neighboring booths.</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="vinyl-time">HOLD</span>
+                  <div>
+                    <span class="vinyl-title">15-Minute Grace Window</span>
+                    <span class="vinyl-sub">Tables are held for 15 minutes past reservation time.</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <p class="pour-meta" style="margin:0;">842 W Fulton Market, Lower Level · Chicago, IL<br>Wed&ndash;Sun 18:00&ndash;01:00</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>Velvet &amp; Bitter</strong> · 842 W Fulton Market, Lower Level, Chicago, IL · host@velvetandbitter.example</div>
+      <div class="footer-links"><a href="index.html">The Lounge</a><a href="menu.html">Cocktails &amp; Flight</a><a href="reserve.html">Reserve Table</a></div>
+    </div>
+  </footer>
+  <script src="app.js" defer></script>
+</body>
+</html>
